@@ -546,7 +546,7 @@ fastkrr = function(data, response,
     return(result_values)
 
   }else if(opt == "pivoted"){
-    rslt = pchol(x, y, lambda = lambda, rho = rho,
+    rslt = pchol(x, y, lambda = lambda, rho = rho, eps = eps,
                  kernel = kernel, m = m, verbose = verbose)
 
     result_values$coefficients = rslt$coefficients
